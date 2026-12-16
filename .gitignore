@@ -1,0 +1,65 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Development environment
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Private transaction-level data
+data/raw/
+data/processed/
+data/private/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Trained model artifacts
+*.pkl
+*.joblib
+
+# Tableau temporary files
+*.twbr
+*.tde
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Testing cache
+.pytest_cache/
+
+# Excel temporary lock files
+~$*
+
+# Local Tableau workbooks and extracts
+dashboard/
+*.hyper
+*.twbr
+*.twb
+*.twbx
+*.tds
+*.tdsx
+
+# Database credentials
+.env
+.env.*
+!.env.example

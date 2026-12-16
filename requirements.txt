@@ -1,0 +1,33 @@
+# Data processing
+pandas
+numpy
+openpyxl
+pyarrow
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Statistics and econometrics
+scipy
+statsmodels
+
+# Machine learning
+scikit-learn
+mlxtend
+
+# PostgreSQL database integration
+sqlalchemy
+psycopg[binary]
+python-dotenv
+
+# Excel reporting
+xlsxwriter
+
+# Interactive analysis
+jupyter
+ipykernel
+
+# Automated data quality testing
+pytest
