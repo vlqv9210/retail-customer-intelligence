@@ -15,40 +15,30 @@ __pycache__/
 .env.*
 !.env.example
 
-# Private transaction-level data
-data/raw/
-data/processed/
-data/private/
+# Local datasets
+data/
+*.csv
+*.tsv
+*.parquet
+*.zip
 
 # Local databases and backups
 *.db
+*.db-*
 *.sqlite
+*.sqlite-*
 *.sqlite3
+*.sqlite3-*
 *.dump
 *.backup
+*.bak
 
 # Trained model artifacts
 *.pkl
 *.joblib
-
-# Tableau temporary files
-*.twbr
-*.tde
-
-# R temporary files
-.Rhistory
-.RData
-.Rproj.user/
-
-# Logs and temporary files
-*.log
-*.tmp
-
-# Testing cache
-.pytest_cache/
-
-# Excel temporary lock files
-~$*
+*.pickle
+*.onnx
+*.rds
 
 # Local Tableau workbooks and extracts
 dashboard/
@@ -56,10 +46,30 @@ dashboard/
 *.twbr
 *.twb
 *.twbx
+*.tde
 *.tds
 *.tdsx
 
-# Database credentials
-.env
-.env.*
-!.env.example
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Excel temporary lock files
+~$*
+
+# Excel files — allow only the reviewed scenario model
+*.xlsx
+*.xls
+*.xlsm
+!excel/retention_campaign_scenario_model.xlsx
